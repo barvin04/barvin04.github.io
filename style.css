@@ -309,6 +309,68 @@ body {
   line-height: 1.5;
 }
 
+/* Schedule of Events */
+.schedule-section {
+  padding-bottom: 1.5rem;
+}
+
+.schedule-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.schedule-day {
+  font-family: 'Cinzel', serif;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  color: var(--gold);
+  margin-bottom: 0.6rem;
+}
+
+.schedule-events {
+  list-style: none;
+}
+
+.schedule-events li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.6rem 0;
+  border-top: 1px solid var(--gold-border);
+}
+
+.schedule-name {
+  font-size: 1.15rem;
+  text-align: left;
+}
+
+.schedule-name small {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.schedule-time {
+  font-size: 1.05rem;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.schedule-time small {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.schedule-note {
+  font-size: 1rem;
+  font-style: italic;
+  color: var(--muted);
+  margin-top: 1.2rem;
+}
+
 /* Contact / Assistance */
 .contact-section {
   padding: 1rem 1.4rem 2rem;
@@ -328,16 +390,23 @@ body {
   margin-bottom: 1.2rem;
 }
 
+.contact-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+}
+
 .contact-btn {
   display: inline-block;
   font-family: 'Montserrat', sans-serif;
   font-size: 0.65rem;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--charcoal);
   background: #ffffff;
   border: 1px solid var(--gold);
-  padding: 0.75rem 1.6rem;
+  padding: 0.75rem 1.2rem;
   text-decoration: none;
   border-radius: 20px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
