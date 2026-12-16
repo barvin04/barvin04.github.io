@@ -1,5 +1,5 @@
 /* script.js */
-const TARGET_DATE = new Date("January 25, 2027 10:00:00").getTime();
+const TARGET_DATE = new Date("2027-01-25T19:00:00+05:30").getTime();
 
 function refreshCountdown() {
   const now = new Date().getTime();
